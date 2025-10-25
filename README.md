@@ -11,12 +11,15 @@
 <a href="https://openreview.net/forum?id=Wtc6wvcYJ0">
     <img src="https://img.shields.io/badge/Paper-TMLR-green" />
 </a>
+
 <a href="https://arxiv.org/abs/2501.17823">
     <img src="https://img.shields.io/badge/arXiv-2501.17823-red" />
 </a>
+
 <a href="https://csiplab.github.io/cross-modal-proxy-tokens/">
     <img src="https://img.shields.io/badge/Project-Webpage-blue" />
 </a>
+
 <a href="https://pytorch.org/">
     <img src="https://img.shields.io/badge/Framework-PyTorch-orange.svg" />
 </a>
@@ -31,8 +34,8 @@ For more details, please check our [arXiv paper](https://arxiv.org/abs/2501.1782
 ## Updates
 - [x] 10/2025: Init repository.
 - [x] 10/2025: Release the code for CMPTs.
-<!-- - [x] 10/2025: Release Mpretrained model weights on [GoogleDrive](https://drive.google.com/drive/folders/1lq20HH8vnsSfzis0TznUvamVILGfcqTD?usp=sharing). -->
 - [x] 10/2025: Accepted by [Transactions on Machine Learning Research (TMLR)](https://openreview.net/forum?id=Wtc6wvcYJ0).
+<!-- - [x] 10/2025: Release Mpretrained model weights on [GoogleDrive](https://drive.google.com/drive/folders/1lq20HH8vnsSfzis0TznUvamVILGfcqTD?usp=sharing). -->
 
 ## Model Architecture
 
