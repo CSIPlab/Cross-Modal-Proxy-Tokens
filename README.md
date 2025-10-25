@@ -204,3 +204,9 @@ If you find the *Cross-Modal Proxy Tokens (CMPTs)* approach useful in your resea
   year={2025}
 }
 ```
+
+
+## Acknowledgements
+Our codebase is built upon the [Missing Aware Prompts](https://github.com/YiLunLee/missing_aware_prompts) repository. We sincerely thank the authors for making their code publicly available.
+
+**Note:** This is a research level repository and might contain issues/bugs. Please contact the authors for any query.
