@@ -195,13 +195,16 @@ python -m scripts.test_audio_video_model with task_finetune_cremad
 
 If you find the *Cross-Modal Proxy Tokens (CMPTs)* approach useful in your research, please consider citing the following work.
 
-- **Cross-Modal Proxy Tokens (CMPTs)** [[arXiv](https://arxiv.org/abs/2501.17823)][[OpenReview](https://openreview.net/forum?id=Wtc6wvcYJ0)]
+- **Cross-Modal Proxy Tokens (CMPTs)** [[arXiv](https://arxiv.org/abs/2501.17823)][[TMLR](https://openreview.net/forum?id=Wtc6wvcYJ0)]
 ```
 @article{reza2025robust,
-  title={Robust Multimodal Learning via Cross-Modal Proxy Tokens},
-  author={Reza, Md Kaykobad and Patil, Ameya and Solh, Mashhour and Asif, M Salman},
-  journal={arXiv preprint arXiv:2501.17823},
-  year={2025}
+    title={Robust Multimodal Learning via Cross-Modal Proxy Tokens},
+    author={Md Kaykobad Reza and Ameya Patil and Mashhour Solh and Salman Asif},
+    journal={Transactions on Machine Learning Research},
+    issn={2835-8856},
+    year={2025},
+    url={https://openreview.net/forum?id=Wtc6wvcYJ0},
+    note={}
 }
 ```
 
